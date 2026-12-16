@@ -1,6 +1,8 @@
 # Kant
 
+By Carlos Agon
 Port to OpenMusic 8 of the PatchWork library **KANT** (c) 1994 IRCAM, Representations Musicales.
+
 
 KANT turns a sequence of durations into a rhythmic notation. The sequence is cut into
 *archi-measures* (one tempo each), and the archi-measures into *measures*; the tempo and
